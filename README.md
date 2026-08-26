@@ -1,183 +1,93 @@
-<div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Ruqian Xie — AI Systems, Multi-Agent Intelligence, and Humanoid Motion Learning" />
-</div>
+<p align="center">
+  <img src="./assets/profile-cover.png" width="100%" alt="Ruqian Xie — multi-agent AI, generative education, and humanoid motion intelligence" />
+</p>
 
-<div align="center">
-  <a href="https://github.com/7ianostalgia/PoetryEduAgent"><img src="https://img.shields.io/badge/Featured-PoetryEduAgent-7C5CFC?style=for-the-badge" alt="PoetryEduAgent" /></a>
-  <img src="https://img.shields.io/badge/Focus-Multi--Agent_Systems-2F81F7?style=for-the-badge" alt="Multi-Agent Systems" />
-  <img src="https://img.shields.io/badge/Focus-Humanoid_Robotics-20C997?style=for-the-badge" alt="Humanoid Robotics" />
-</div>
+I am **Ruqian Xie**, an AI and robotics developer at **Beijing Information Science and Technology University**. I build verifiable intelligent systems at the intersection of **multi-agent collaboration**, **generative AI**, and **humanoid motion learning**.
 
-<br />
+My work follows one recurring question: how can generated content and human motion become systems that are observable, reviewable, and reliable enough to use?
 
-## Hello, I'm Ruqian 👋
-
-I am an AI and robotics developer at **Beijing Information Science and Technology University (BISTU)**. I build verifiable intelligent systems that connect **multi-agent orchestration**, **generative AI**, and **embodied intelligence**.
-
-My work spans two complementary directions: reliable AI applications that can generate, review, and improve their own outputs, and humanoid motion systems that turn human movement into validated robot trajectories and learned control policies.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧠 Multi-Agent Systems</h3>
-      Role-aware agents, model routing, event-driven orchestration, review gates, traceable decisions, and bounded self-correction.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎨 Generative AI for Education</h3>
-      Personalized learning resources, classical Chinese poetry understanding, text-to-image generation, and multimodal quality control.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤖 Humanoid Motion Intelligence</h3>
-      Motion retargeting, full-body imitation learning, simulation-first validation, PPO training, and policy delivery.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/7ianostalgia/PoetryEduAgent">PoetryEduAgent</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/7ianostalgia/PoetryVision">PoetryVision</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#humanoid-motion-intelligence">Humanoid Motion Intelligence</a>
+</p>
 
 ---
 
-## Featured Work
+## Selected Work
 
-### PoetryEduAgent · AI-Powered Classical Poetry Learning
+### PoetryEduAgent
 
-> A multi-agent personalized learning-resource system for classical Chinese poetry, built around observable orchestration, multimodal generation, dual review gates, and student assessment.
+**A multi-agent learning system that turns classical Chinese poetry into personalized teaching resources, generated imagery, and assessable student experiences.**
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/7ianostalgia/PoetryEduAgent">
-    <img src="https://img.shields.io/badge/Explore_the_repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore PoetryEduAgent" />
+    <img src="./assets/poetry-teacher-workspace.png" width="100%" alt="PoetryEduAgent teacher workspace for creating an AI-assisted classical poetry lesson" />
   </a>
-  <a href="https://github.com/7ianostalgia/PoetryVision">
-    <img src="https://img.shields.io/badge/Companion_project-PoetryVision-5865F2?style=for-the-badge" alt="PoetryVision" />
-  </a>
-</div>
+</p>
+
+PoetryEduAgent coordinates specialized agents for knowledge retrieval, poem analysis, learning-resource generation, text-to-image prompting, visual generation, and assessment. Text and imagery pass through independent reviewers before a final dual-review gate, while teachers can inspect the execution trace and request targeted revisions.
+
+- **Personalized learning:** adapts explanations, imagery, activities, and assessments to grade level and learning goals.
+- **Independent review paths:** evaluates educational content and generated images separately before release.
+- **Observable orchestration:** records agent events, review decisions, correction attempts, and learning reports.
+
+**Built with:** Qwen · Qwen-VL · DeepSeek · Kolors · RAG · FastAPI · SQLite · Server-Sent Events
+
+[Explore PoetryEduAgent →](https://github.com/7ianostalgia/PoetryEduAgent) · [View the companion PoetryVision project →](https://github.com/7ianostalgia/PoetryVision)
+
+<details>
+  <summary><strong>View the multi-agent execution workspace</strong></summary>
+  <br />
+  <img src="./assets/poetry-agent-pipeline.png" width="100%" alt="PoetryEduAgent execution workspace showing coordinated agents and review stages" />
+</details>
 
 <br />
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/7ianostalgia/PoetryEduAgent/main/assets/screenshots/teacher-workspace.png" width="100%" alt="PoetryEduAgent teacher workspace" />
-    </td>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/7ianostalgia/PoetryEduAgent/main/assets/screenshots/agent-pipeline.png" width="100%" alt="PoetryEduAgent multi-agent pipeline dashboard" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Role-aware teacher workspace</b></sub></td>
-    <td align="center"><sub><b>Real-time multi-agent execution dashboard</b></sub></td>
-  </tr>
-</table>
+### Humanoid Motion Intelligence
 
-#### What makes it different
+**An end-to-end research workflow for converting human motion into validated trajectories and motion-imitation policies for an Omni 29-DoF humanoid.**
 
-- **Personalized learning:** adapts explanations, activities, and assessments to grade level, learning goals, and student weaknesses.
-- **Two coordinated branches:** produces structured teaching resources and poetry-inspired imagery in parallel.
-- **Independent quality control:** reviews educational content and generated images separately before a final dual-gate decision.
-- **Visible and correctable execution:** records agent events, review results, revision attempts, teacher feedback, and student reports.
-- **Teacher and student experiences:** supports lesson preparation, self-study cards, four-question assessments, rubric-based scoring, and targeted feedback.
+<p align="center">
+  <img src="./assets/humanoid-motion-contact-sheet.png" width="100%" alt="Contact sheet of a humanoid executing a long full-body motion sequence in simulation" />
+</p>
 
-```mermaid
-flowchart LR
-    A[Poem + Learner Profile] --> B[Knowledge Retrieval]
-    B --> C[Poem Analysis]
-    C --> D1[Imagery Agent]
-    D1 --> E1[Prompt Compiler]
-    E1 --> F1[Kolors Generation]
-    F1 --> G1[Vision Review]
-    C --> D2[Learning Resource Agent]
-    D2 --> E2[Text Review]
-    G1 --> H{Dual Review Gate}
-    E2 --> H
-    H --> I1[Teacher Resource Pack]
-    H --> I2[Student Learning Space]
-    I2 --> J[Assessment + Learning Report]
-```
+Rather than treating retargeting, simulation, and reinforcement learning as separate experiments, I connect them as one continuous engineering thread:
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Qwen_2.5-111827?style=flat-square" alt="Qwen 2.5" />
-  <img src="https://img.shields.io/badge/Qwen--VL-111827?style=flat-square" alt="Qwen-VL" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFF?style=flat-square" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Kolors-8B5CF6?style=flat-square" alt="Kolors" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/SSE-10B981?style=flat-square" alt="Server-Sent Events" />
-</div>
+**Human motion** → **GMR / inverse-kinematics retargeting** → **MuJoCo and Blender acceptance** → **Isaac Lab / UniLab motion-imitation training** → **checkpoint, ONNX, and Sim2Sim verification**
 
-<br />
+- **Motion representation:** skeleton topology, frame rate, coordinates, root semantics, quaternion conventions, and 29-joint policy order.
+- **Physical acceptance:** joint limits, continuity, contacts, collision behavior, root motion, and visual fidelity across long sequences.
+- **Learning and delivery:** PPO-based imitation, observation-contract checks, checkpoint compatibility, policy export, and simulation-first deployment boundaries.
 
-### Humanoid Motion Intelligence Pipeline
-
-> An end-to-end, simulation-first workflow that transforms human motion into validated humanoid trajectories and motion-imitation policies.
-
-<div align="center">
-  <img src="./assets/robotics-pipeline.svg" width="100%" alt="Humanoid motion intelligence pipeline" />
-</div>
-
-The work is organized as one continuous engineering pipeline rather than a collection of isolated robotics experiments:
-
-- parse human skeletons, frame rates, coordinate systems, root motion, and quaternion conventions;
-- retarget full-body motion through **GMR / inverse kinematics** to an **Omni 29-DoF humanoid**;
-- verify joint order, limits, continuity, contacts, root semantics, and visual fidelity in **MuJoCo** and **Blender**;
-- package validated motion data for **Isaac Lab** and **UniLab**;
-- train motion-imitation policies with **PPO / DeepMimic-style objectives**;
-- validate checkpoints, observation contracts, ONNX exports, and Sim2Sim boundaries before deployment.
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Omni-29_DoF-20C997?style=flat-square" alt="Omni 29 DoF" />
-  <img src="https://img.shields.io/badge/MuJoCo-111827?style=flat-square" alt="MuJoCo" />
-  <img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Lab" />
-  <img src="https://img.shields.io/badge/UniLab-0EA5E9?style=flat-square" alt="UniLab" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/PPO-7C5CFC?style=flat-square" alt="PPO" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" />
-</div>
+**Research stack:** Python · PyTorch · MuJoCo · Blender · Isaac Lab · UniLab · RSL-RL · PPO · ONNX
 
 ---
 
-## Competitions
+## Competition Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏆 “Youth Innovation Beijing” 2026 “Challenge Cup”</h3>
-      <p><b>Capital College Students Entrepreneurship Plan Competition</b></p>
-      <p><code>Participant · 2026</code></p>
-      <p>Developed <b>PoetryEduAgent</b> as a competition-oriented AI education system combining multi-agent collaboration, generative imagery, independent content review, visual review, and learning assessment.</p>
-      <a href="https://www.bjyouth.gov.cn/news/workDynamics/815476140257349.html">Official event page →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 2026 World Humanoid Robot Games</h3>
-      <p><b>Second Edition · Beijing</b></p>
-      <p><code>Participant · 2026</code></p>
-      <p>Worked on humanoid motion intelligence, including full-body motion retargeting, visual acceptance, trajectory preparation, and motion-imitation research for robot performance.</p>
-      <a href="https://www.whrgoc.com/">Official event website →</a>
-    </td>
-  </tr>
-</table>
+### “Youth Innovation Beijing” 2026 “Challenge Cup”
+
+**Capital College Students Entrepreneurship Plan Competition · Participant**
+
+Developed PoetryEduAgent as a competition-oriented AI education system combining multi-agent collaboration, classical-poetry understanding, text-to-image generation, independent text and visual review, and student assessment.
+
+[Official competition announcement →](https://www.bjyouth.gov.cn/news/workDynamics/815476140257349.html)
+
+### 2026 World Humanoid Robot Games
+
+**Second Edition · Beijing · Participant**
+
+Working on humanoid motion intelligence for competition preparation, including full-body motion retargeting, long-sequence visual acceptance, trajectory preparation, and motion-imitation research.
+
+[Official event website →](https://www.whrgoc.com/)
 
 ---
 
-## Technology Map
+## Working Areas
 
-| Area | Tools & Methods |
-| --- | --- |
-| **AI & Agents** | Python · Qwen · DeepSeek · RAG · multi-agent orchestration · prompt engineering · multimodal review |
-| **Generative AI** | Kolors · SDXL · LoRA · structured prompting · image generation · visual quality control |
-| **Robotics & RL** | GMR · inverse kinematics · MuJoCo · Isaac Lab · UniLab · PPO · RSL-RL · motion imitation |
-| **Backend & Data** | FastAPI · Pydantic · SQLite · REST APIs · SSE · event persistence |
-| **Engineering & Visualization** | PyTorch · ONNX · Blender · Linux · Docker · Git · FFmpeg |
+**AI systems** — multi-agent orchestration, model routing, retrieval-augmented generation, multimodal review, bounded correction, and traceable execution.
 
-## Current Focus
+**Embodied intelligence** — human-motion retargeting, whole-body control, simulation validation, reinforcement learning, and policy delivery.
 
-```text
-01  Reliable multi-agent workflows with explicit review and correction boundaries
-02  Generative AI for personalized, evidence-aware learning experiences
-03  Long-horizon and multi-character humanoid motion imitation
-04  Simulation-first validation from motion data to deployable robot policies
-```
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Building intelligence that can be generated, reviewed, simulated, and verified" />
-</div>
+**Engineering** — Python, FastAPI, PyTorch, SQLite, Linux, Docker, Git, FFmpeg, and reproducible evaluation workflows.
