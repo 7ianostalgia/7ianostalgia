@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://ruqian-xie.buzzy-brook-1687.chatgpt.site">个人网站</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#selected-work">项目实践</a>&nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="#user-content-selected-work">项目实践</a>&nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/7ianostalgia/PoetryEduAgent">PoetryEduAgent</a>&nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="mailto:ra1nbow0330@icloud.com">联系我</a>
 </p>
